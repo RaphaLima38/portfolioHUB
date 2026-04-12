@@ -216,7 +216,8 @@ li {
 }
 
 .button,
-.text-link {
+.text-link,
+.contact-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -346,6 +347,23 @@ li {
 .contact-card {
   color: inherit;
   text-decoration: none;
+}
+
+.contact-button {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.contact-button .contact-label,
+.contact-button strong {
+  width: 100%;
+  text-align: left;
+}
+
+.contact-button {
+  display: block;
+  font: inherit;
 }
 
 .contact-card strong {
