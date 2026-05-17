@@ -4,12 +4,22 @@
 
 Registrar evidencias do uso de branch, pull request e fluxo colaborativo.
 
-## Evidencias planejadas
+## Evidencias registradas
 
-- pull request interno no proprio repositorio para registrar a organizacao da etapa intermediaria
-- branch de funcionalidade enviada ao GitHub
-- registro de um fork de repositorio publico usado para pratica de colaboracao
+- branch interna: `feature/repositorio-versionado`
+- pull request interno: `https://github.com/RaphaLima38/portfolioHUB/pull/1`
+- fork publico de pratica: `https://github.com/RaphaLima38/Spoon-Knife`
+- branch no fork: `docs/pratica-pai-ceub`
+- pull request de pratica no fork: `https://github.com/octocat/Spoon-Knife/pull/40009`
+
+## O que isso demonstra
+
+- organizacao do trabalho em branch separada
+- envio da branch para o GitHub
+- abertura de pull request interno
+- uso de fork de repositorio publico
+- envio de modificacao para o repositorio original via pull request
 
 ## Observacao
 
-Os links finais de branch, pull request e fork devem ser adicionados aqui depois da publicacao completa do fluxo no GitHub.
+No repositorio principal, a colaboracao foi demonstrada pelo fluxo de branch e pull request. No fork de pratica, o objetivo foi registrar o uso de fork e envio de PR para um repositorio publico de treinamento.
