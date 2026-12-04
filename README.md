@@ -1,63 +1,58 @@
 # portfolioHUB
 
-Repositorio principal de Raphael Victor Gomes Lima para reunir portfolio, projetos academicos e documentacao de versionamento.
+Repositório principal de Raphael Victor Gomes Lima para reunir o portfólio, projetos acadêmicos e a documentação de versionamento.
 
 ## Links
 
-- Site publicado: `https://raphalima38.github.io/portfolioHUB/`
-- Repositorio: `https://github.com/RaphaLima38/portfolioHUB`
-- LinkedIn: `https://www.linkedin.com/in/raphael-victor-gomes-lima-200b5a37a/`
+- **Site publicado:** [raphalima38.github.io/portfolioHUB](https://raphalima38.github.io/portfolioHUB/)
+- **Entrega final (GitHub-Page):** [raphalima38.github.io/GitHub-Page](https://raphalima38.github.io/GitHub-Page/)
+- **LinkedIn:** [Raphael Victor Gomes Lima](https://www.linkedin.com/in/raphael-victor-gomes-lima-200b5a37a/)
 
 ## Objetivo
 
-Este repositorio foi organizado para a etapa intermediaria da disciplina, com foco em:
+Este repositório foi organizado para a etapa intermediária da disciplina, com foco em:
 
 - versionamento com Git e GitHub
-- organizacao de projetos em pastas
-- documentacao por README
+- organização de projetos em pastas
+- documentação por README
 - uso de branch e pull request
-- integracao com portfolio e LinkedIn
+- integração com portfólio e LinkedIn
 
 ## Estrutura
 
 ```text
 portfolioHUB/
-|-- index.html
-|-- style.css
-|-- script.js
-|-- slides.html
-|-- assets/
-|-- projetos/
-|   |-- portfolio-site/
-|   |-- modelagem-spotify/
-|   |-- modelagem-produtos-limpeza/
-|   |-- saas-amigo-secreto/
-|-- documentacao/
+├── index.html
+├── style.css
+├── script.js
+├── slides.html
+├── assets/
+├── projetos/
+│   ├── portfolio-site/
+│   ├── modelagem-spotify/
+│   ├── modelagem-produtos-limpeza/
+│   └── saas-amigo-secreto/
+└── documentacao/
 ```
 
-## Projetos incluidos
+## Projetos incluídos
 
-### 1. portfolio-site
-Projeto do site principal do portfolio, publicado com GitHub Pages.
-
-### 2. modelagem-spotify
-Projeto academico de modelagem de dados inspirado em um sistema de streaming, com foco em DER, entidades associativas e normalizacao.
-
-### 3. modelagem-produtos-limpeza
-Caso academico de modelagem de uma firma de produtos de limpeza, com entidades, relacionamentos e regras de negocio.
-
-### 4. saas-amigo-secreto
-Proposta de modelagem para um sistema SaaS de amigo secreto, com participantes, edicoes, sorteios, mensagens e notificacoes.
+| Projeto | Descrição |
+|:--|:--|
+| [portfolio-site](projetos/portfolio-site) | Site principal do portfólio, publicado com GitHub Pages |
+| [modelagem-spotify](projetos/modelagem-spotify) | Modelagem de dados inspirada em um sistema de streaming, com foco em DER, entidades associativas e normalização |
+| [modelagem-produtos-limpeza](projetos/modelagem-produtos-limpeza) | Caso de modelagem de uma firma de produtos de limpeza, com entidades, relacionamentos e regras de negócio |
+| [saas-amigo-secreto](projetos/saas-amigo-secreto) | Proposta de modelagem para um SaaS de amigo secreto, com participantes, edições, sorteios, mensagens e notificações |
 
 ## Versionamento
 
-As praticas de versionamento e organizacao usadas neste repositorio estao documentadas em:
+As práticas de versionamento e organização usadas neste repositório estão documentadas em:
 
-- [documentacao/README.md](documentacao/README.md)
-- [documentacao/versionamento.md](documentacao/versionamento.md)
-- [documentacao/colaboracao.md](documentacao/colaboracao.md)
-- [documentacao/linkedin.md](documentacao/linkedin.md)
+- [Visão geral da documentação](documentacao/README.md)
+- [Versionamento](documentacao/versionamento.md)
+- [Colaboração](documentacao/colaboracao.md)
+- [LinkedIn](documentacao/linkedin.md)
 
-## Observacao
+## Observação
 
-O site do portfolio continua na raiz do repositorio para manter a publicacao no GitHub Pages funcionando sem alterar a URL ja utilizada.
+O site do portfólio continua na raiz do repositório para manter a publicação no GitHub Pages funcionando sem alterar a URL já utilizada.
